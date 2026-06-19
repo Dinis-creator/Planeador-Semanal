@@ -1,0 +1,105 @@
+:root {
+  --bg: #0f1115;
+  --card: #171a21;
+  --text: #e6e6e6;
+  --muted: #9aa4b2;
+  --accent: #7c5cff;
+  --accent2: #4fd1c5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: radial-gradient(circle at top, #1a1f2e, var(--bg));
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 25px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* GRID */
+.week {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 14px;
+  padding: 20px;
+}
+
+/* DAY CARD */
+.day {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.06);
+  transition: 0.2s;
+}
+
+.day:hover {
+  transform: translateY(-3px);
+}
+
+.day h2 {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: #1f2430;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* TASKS */
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+li {
+  background: rgba(255,255,255,0.05);
+  padding: 6px;
+  margin-top: 6px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+li button {
+  background: transparent;
+  color: red;
+  border: none;
+  cursor: pointer;
+  width: auto;
+}
